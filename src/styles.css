@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.app {
+  padding: 2rem;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px rgba(0,0,0,0.2);
+}
+
+.form {
+  margin-bottom: 2rem;
+}
+
+.input {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  margin-right: 0.5rem;
+  width: 200px;
+  font-size: 1rem;
+}
+
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  background: #0077ff;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #005fcc;
+}
+
+.card {
+  margin-top: 2rem;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 2rem;
+  display: inline-block;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  min-width: 250px;
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.info {
+  font-size: 1.2rem;
+}
+
+.error {
+  color: #ff3333;
+  font-weight: bold;
+}
+.loader {
+  border: 6px solid rgba(255, 255, 255, 0.3);
+  border-top: 6px solid #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+}
